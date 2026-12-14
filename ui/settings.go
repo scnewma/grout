@@ -50,7 +50,6 @@ var settingsMenu = []settingsEntry{
 	{"tools", "settings_tools", "Tools", SettingsActionTools},
 	{"advanced", "settings_advanced", "Advanced", SettingsActionAdvanced},
 	{"info", "settings_info", "Grout Info", SettingsActionInfo},
-	{"check_updates", "update_check_for_updates", "Check for Updates", SettingsActionCheckUpdate},
 }
 
 func (s *SettingsScreen) Draw(input SettingsInput) (SettingsOutput, error) {

@@ -2,16 +2,17 @@
   "3do": [],
   "acpc": [],
   "amiga": [],
-  "arcade": [
-    "FinalBurn Neo",
-    "fbneo",
-    "MAME"
-  ],
+  "arcade": [],
   "arduboy": [],
   "atari-st": [],
-  "atari2600": [],
+  "atari2600": [
+    "ATARI2600/Stella 2014",
+    "ATARI2600/Stella"
+  ],
   "atari5200": [],
-  "atari7800": [],
+  "atari7800": [
+    "ATARI7800/ProSystem"
+  ],
   "c128": [],
   "c64": [],
   "cave-story": [],
@@ -21,46 +22,82 @@
   "colecovision": [],
   "cpet": [],
   "dc": [
-    "reicast"],
+    "DC/Flycast"
+  ],
   "doom": [],
   "dos": [],
   "fairchild-channel-f": [],
-  "famicom": [],
+  "famicom": [
+    "FC/FCEUmm",
+    "FC/Nestopia",
+    "FC/QuickNES",
+    "FC/Mesen"
+  ],
   "fds": [],
-  "g-and-w": [],
+  "g-and-w": [
+    "GW/GW"
+  ],
   "galaksija": [],
-  "gamegear": [],
+  "gamegear": [
+    "GG/PicoDrive",
+    "GG/Genesis Plus GX"
+  ],
   "gb": [
-    "mGBA"
+    "GB/Gambatte",
+    "GB/mGBA",
+    "GB/Gearboy",
+    "GB/TGB Dual"
   ],
   "gba": [
-    "mGBA"
+    "GBA/mGBA",
+    "GBA/gpSP",
+    "GBA/VBA-M",
+    "GBA/VBA Next",
+    "GBA/Meteor"
   ],
   "gbc": [
-    "mGBA"
+    "GBC/Gambatte",
+    "GBC/mGBA",
+    "GBC/Gearboy",
+    "GBC/TGB Dual"
   ],
-  "genesis": [],
+  "genesis": [
+    "MD/PicoDrive",
+    "MD/Genesis Plus GX",
+    "MD/Genesis Plus GX Wide"
+  ],
   "intellivision": [],
   "j2me": [],
   "jaguar": [],
   "karaoke": [],
   "lowres": [],
   "lua": [],
-  "lynx": [],
+  "lynx": [
+    "LYNX/Handy"
+  ],
   "media-player": [],
   "mega-duck-slash-cougar-boy": [],
   "msx": [],
-  "n64": [],
-  "naomi": [
-    "reicast"
+  "n64": [
+    "N64/ParaLLEl N64"
   ],
+  "naomi": [],
   "nds": [],
   "neo-geo-cd": [],
-  "neo-geo-pocket": [],
-  "neo-geo-pocket-color": [],
+  "neo-geo-pocket": [
+    "NGP/Beetle NeoPop"
+  ],
+  "neo-geo-pocket-color": [
+    "NGC/Beetle NeoPop"
+  ],
   "neogeoaes": [],
   "neogeomvs": [],
-  "nes": [],
+  "nes": [
+    "FC/FCEUmm",
+    "FC/Nestopia",
+    "FC/QuickNES",
+    "FC/Mesen"
+  ],
   "odyssey": [],
   "onscripter": [],
   "openbor": [],
@@ -71,35 +108,46 @@
   "pico": [],
   "pico-8": [],
   "pokemon-mini": [],
-  "ports": [
-    "External"
-  ],
-  "psp": [
-    "../../../.config/ppsspp/PSP/SAVEDATA",
-    "PPSSPP (External)",
-    "PPSSPP"
-  ],
+  "ports": [],
+  "psp": [],
   "psx": [
-    "PCSX-ReARMed"
+    "PS/PCSX-ReARMed",
+    "PS/DuckStation",
+    "PS/SwanStation"
   ],
   "quake": [],
   "rpg-maker": [],
   "saturn": [
-    "yabasanshiro"
+    "SATURN/YabaSanshiro"
   ],
   "scummvm": [],
   "sega32": [],
   "segacd": [],
   "sfam": [
-    "snes9x"
+    "SFC/Snes9x",
+    "SFC/Snes9x 2002",
+    "SFC/Snes9x 2005",
+    "SFC/Beetle Supafaust",
+    "SFC/ChimeraSNES"
   ],
   "sg1000": [],
   "sharp-x68000": [],
-  "sms": [],
-  "snes": [],
+  "sms": [
+    "MS/PicoDrive",
+    "MS/Genesis Plus GX"
+  ],
+  "snes": [
+    "SFC/Snes9x",
+    "SFC/Snes9x 2002",
+    "SFC/Snes9x 2005",
+    "SFC/Beetle Supafaust",
+    "SFC/ChimeraSNES"
+  ],
   "supergrafx": [],
   "supervision": [],
-  "tg16": [],
+  "tg16": [
+    "PCE/Beetle PCE Fast"
+  ],
   "ti-83": [],
   "tic-80": [],
   "turbografx-cd": [],
@@ -111,8 +159,12 @@
   "virtualboy": [],
   "wasm-4": [],
   "wolfenstein-3d": [],
-  "wonderswan": [],
-  "wonderswan-color": [],
+  "wonderswan": [
+    "WS/Beetle WonderSwan"
+  ],
+  "wonderswan-color": [
+    "WSC/Beetle WonderSwan"
+  ],
   "x1": [],
   "zx81": [],
   "zxs": []

@@ -66,7 +66,9 @@
   "neo-geo-pocket": [
     "NGP"
   ],
-  "neo-geo-pocket-color": [],
+  "neo-geo-pocket-color": [
+    "NGC"
+  ],
   "neogeoaes": [],
   "neogeomvs": [],
   "nes": [
@@ -81,10 +83,10 @@
   "pc-fx": [],
   "philips-cd-i": [],
   "pico": [
-    "PICO8"
+    "PICO"
   ],
   "pico-8": [
-    "PICO8"
+    "PICO"
   ],
   "pokemon-mini": [],
   "ps2": [],
@@ -95,7 +97,7 @@
     "PS"
   ],
   "saturn": [
-    "SS"
+    "SATURN"
   ],
   "sega32": [],
   "segacd": [],
@@ -125,7 +127,9 @@
   "wonderswan": [
     "WS"
   ],
-  "wonderswan-color": [],
+  "wonderswan-color": [
+    "WSC"
+  ],
   "x1": [],
   "zx81": [],
   "zxs": []

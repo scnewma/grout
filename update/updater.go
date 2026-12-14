@@ -6,7 +6,6 @@ import (
 	"encoding/hex"
 	"fmt"
 	"grout/cfw"
-	"grout/romm"
 	"grout/settings"
 	"grout/version"
 	"io"
@@ -16,7 +15,6 @@ import (
 	"runtime"
 	"strings"
 
-	gaba "github.com/BrandonKowalski/gabagool/v2/pkg/gabagool"
 	"go.uber.org/atomic"
 )
 
@@ -64,63 +62,12 @@ func getInstallRoot(c cfw.CFW) (string, error) {
 // For ReleaseChannelMatchRomM, the host parameter is required to fetch the RomM version.
 // For other channels, the host parameter is optional and ignored.
 func CheckForUpdate(c cfw.CFW, releaseChannel settings.ReleaseChannel, host *settings.Host) (*Info, error) {
-	currentVersion := version.Get().Version
-
-	if currentVersion == "dev" {
-		return &Info{
-			CurrentVersion:  currentVersion,
-			UpdateAvailable: false,
-		}, nil
-	}
-
-	logger := gaba.GetLogger()
-
-	versions, err := FetchVersionsFile()
-	if err != nil {
-		return nil, fmt.Errorf("failed to check for updates: %w", err)
-	}
-
-	var release *ChannelRelease
-
-	switch releaseChannel {
-	case settings.ReleaseChannelMatchRomM:
-		if host == nil {
-			return nil, fmt.Errorf("host is required for Match RomM release channel")
-		}
-
-		client := romm.NewClientFromHost(*host)
-		heartbeat, err := client.GetHeartbeat()
-		if err != nil {
-			return nil, fmt.Errorf("failed to get RomM version: %w", err)
-		}
-
-		logger.Debug("fetched RomM version for update check", "version", heartbeat.System.Version)
-
-		rommVer, err := ParseVersion(heartbeat.System.Version)
-		if err != nil {
-			return nil, fmt.Errorf("failed to parse RomM version: %w", err)
-		}
-
-		key := fmt.Sprintf("%d.%d.%d", rommVer.Major, rommVer.Minor, rommVer.Patch)
-		release = versions.RomM[key]
-		if release == nil {
-			return nil, fmt.Errorf("no Grout release found matching RomM version %s", key)
-		}
-
-	case settings.ReleaseChannelBeta:
-		release = versions.Beta
-		if release == nil {
-			return nil, fmt.Errorf("no beta release available")
-		}
-
-	default:
-		release = versions.Stable
-		if release == nil {
-			return nil, fmt.Errorf("no stable release available")
-		}
-	}
-
-	return checkRelease(c, release, currentVersion)
+	// Official TrimUI packages write saves beside the core name only. Installing
+	// one over this build would stop CrossMix from seeing synced saves.
+	return &Info{
+		CurrentVersion:  version.Get().Version,
+		UpdateAvailable: false,
+	}, nil
 }
 
 // checkRelease works out whether a release is worth offering and where to get

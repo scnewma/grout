@@ -28,7 +28,8 @@ func GetRomDirectory() string {
 }
 
 func GetBIOSDirectory() string {
-	return filepath.Join(GetBasePath(), "RetroArch", ".retroarch", "system")
+	// CrossMix reads BIOS from the card root, not RetroArch's system directory.
+	return filepath.Join(GetBasePath(), "BIOS")
 }
 
 func GetBaseSavePath() string {
